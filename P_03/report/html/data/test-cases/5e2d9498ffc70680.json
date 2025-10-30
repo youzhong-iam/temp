@@ -1,0 +1,143 @@
+{
+  "uid" : "5e2d9498ffc70680",
+  "name" : "test_login_001[d1]",
+  "fullName" : "test.test_login.Test01#test_login_001",
+  "historyId" : "567fabc1b3ad04194648d69c199812d7",
+  "time" : {
+    "start" : 1761788792420,
+    "stop" : 1761788799457,
+    "duration" : 7037
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "_Class__pytest_setup_class",
+    "time" : {
+      "start" : 1761788769082,
+      "stop" : 1761788769082,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "测试一些正向的测试用例:K001 K003",
+      "time" : {
+        "start" : 1761788792421,
+        "stop" : 1761788799457,
+        "duration" : 7036
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "212f76f7005521af",
+        "name" : "第一步：打开首页",
+        "source" : "212f76f7005521af.attach",
+        "type" : "text/plain",
+        "size" : 18
+      }, {
+        "uid" : "2181c7dbeda19b89",
+        "name" : "第2步：点击首页页面上的登录按钮",
+        "source" : "2181c7dbeda19b89.attach",
+        "type" : "application/octet-stream",
+        "size" : 0
+      }, {
+        "uid" : "1af9d60c605aae92",
+        "name" : "第3步：输入账号: nswe ",
+        "source" : "1af9d60c605aae92.attach",
+        "type" : "application/octet-stream",
+        "size" : 0
+      }, {
+        "uid" : "95b5f59b3581a96",
+        "name" : "第n步：登录成功后的截图",
+        "source" : "95b5f59b3581a96.png",
+        "type" : "image/png",
+        "size" : 73067
+      } ],
+      "parameters" : [ {
+        "name" : "d",
+        "value" : "{'key': 'K003', 'zanhao': ' nswe ', 'pwd': '111111', 'yuqi': 'nswe，欢迎光临', 'suomin': '账号首尾带空格'}"
+      } ],
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "_Class__pytest_setup_class::0",
+    "time" : {
+      "start" : 1761788932273,
+      "stop" : 1761788932273,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "severity",
+    "value" : "minor"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test01"
+  }, {
+    "name" : "host",
+    "value" : "WIN-VFH4K2S5P24"
+  }, {
+    "name" : "thread",
+    "value" : "10024-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "d",
+    "value" : "{'key': 'K003', 'zanhao': ' nswe ', 'pwd': '111111', 'yuqi': 'nswe，欢迎光临', 'suomin': '账号首尾带空格'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "minor",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "5e2d9498ffc70680.json",
+  "parameterValues" : [ "{'key': 'K003', 'zanhao': ' nswe ', 'pwd': '111111', 'yuqi': 'nswe，欢迎光临', 'suomin': '账号首尾带空格'}" ]
+}

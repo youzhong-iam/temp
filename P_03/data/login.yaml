@@ -1,0 +1,50 @@
+test_login_001:
+  K001:
+    zanhao: "nswe"
+    pwd: "111111"
+    yuqi: "nswe，欢迎光临"
+    suomin: "正确账号正确密码"
+
+  K003:
+    zanhao: " nswe "
+    pwd: "111111"
+    yuqi: "nswe，欢迎光临"
+    suomin: "账号首尾带空格"
+
+test_login_002:
+  K002:
+    zanhao: "nswe"
+    pwd: "123456"
+    suomin: "正确账号错误密码"
+
+  K010:
+    zanhao: "nswes"
+    pwd: "111111"
+    suomin: "错误账号正确密码"
+
+test_login_003:
+  K005:
+    zanhao: ""
+    pwd: "111111"
+    suomin: "账号为空"
+
+test_login_004:
+  K004:
+    zanhao: "nswe"
+    pwd: " 111111 "
+    suomin: "密码首尾带空格"
+
+  K006:
+    zanhao: "nswe"
+    pwd: ""
+    suomin: "密码为空"
+
+  K008:
+    zanhao: "nswe"
+    pwd: "1111"
+    suomin: "密码长度低于业务要求"
+
+  K009:
+    zanhao: "nswe"
+    pwd: "1111111111111111111111111111111111111111111111111111111111111111111111111"
+    suomin: "密码长度大于业务要求"

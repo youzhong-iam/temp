@@ -1,0 +1,24 @@
+test_login_001:
+  K001:
+    username: "张三"
+    pwd: "12345"
+    yuqi: "登录成功"
+    suomin: "正确账号正确密码"
+
+  K002:
+    username: "张三"
+    pwd: "454545"
+    yuqi: "登录失败"
+    suomin: "正确账号错误密码"
+
+test_login_002:
+  K003:
+    username: " 张三 "
+    pwd: "123456"
+    yuqi: "登录成功"
+    suomin: "账号首尾带空格"
+  K004:
+    username: "张三"
+    pwd: ""
+    yuqi: "密码不能为空"
+    suomin: "密码为空"

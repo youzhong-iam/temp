@@ -1,0 +1,116 @@
+{
+  "uid" : "685a794ef8d2068c",
+  "name" : "test_login_002[d0]",
+  "fullName" : "test.test_login.Test01#test_login_002",
+  "historyId" : "9b00bd515d97ef56b9c4a24b876e409b",
+  "time" : {
+    "start" : 1761788809343,
+    "stop" : 1761788816533,
+    "duration" : 7190
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "_Class__pytest_setup_class",
+    "time" : {
+      "start" : 1761788769082,
+      "stop" : 1761788769082,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "测试一些异常的测试用例:K002 K010",
+      "time" : {
+        "start" : 1761788809343,
+        "stop" : 1761788816533,
+        "duration" : 7190
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "d",
+        "value" : "{'key': 'K002', 'zanhao': 'nswe', 'pwd': '123456', 'suomin': '正确账号错误密码'}"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "_Class__pytest_setup_class::0",
+    "time" : {
+      "start" : 1761788932273,
+      "stop" : 1761788932273,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test01"
+  }, {
+    "name" : "host",
+    "value" : "WIN-VFH4K2S5P24"
+  }, {
+    "name" : "thread",
+    "value" : "10024-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "d",
+    "value" : "{'key': 'K002', 'zanhao': 'nswe', 'pwd': '123456', 'suomin': '正确账号错误密码'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "685a794ef8d2068c.json",
+  "parameterValues" : [ "{'key': 'K002', 'zanhao': 'nswe', 'pwd': '123456', 'suomin': '正确账号错误密码'}" ]
+}

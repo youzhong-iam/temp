@@ -1,0 +1,88 @@
+{
+  "uid" : "b2eadd9080d9c1a8",
+  "name" : "test_login_003[d0]",
+  "fullName" : "test.test_login.Test01#test_login_003",
+  "historyId" : "cb6ac26046275741167354e731a4f7f7",
+  "time" : {
+    "start" : 1761788846360,
+    "stop" : 1761788858785,
+    "duration" : 12425
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "_Class__pytest_setup_class",
+    "time" : {
+      "start" : 1761788769082,
+      "stop" : 1761788769082,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "afterStages" : [ {
+    "name" : "_Class__pytest_setup_class::0",
+    "time" : {
+      "start" : 1761788932273,
+      "stop" : 1761788932273,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test01"
+  }, {
+    "name" : "host",
+    "value" : "WIN-VFH4K2S5P24"
+  }, {
+    "name" : "thread",
+    "value" : "10024-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "d",
+    "value" : "{'key': 'K005', 'zanhao': '', 'pwd': '111111', 'suomin': '账号为空'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b2eadd9080d9c1a8.json",
+  "parameterValues" : [ "{'key': 'K005', 'zanhao': '', 'pwd': '111111', 'suomin': '账号为空'}" ]
+}

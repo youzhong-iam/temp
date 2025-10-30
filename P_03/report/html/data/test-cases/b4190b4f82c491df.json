@@ -1,0 +1,88 @@
+{
+  "uid" : "b4190b4f82c491df",
+  "name" : "test_login_004[d2]",
+  "fullName" : "test.test_login.Test01#test_login_004",
+  "historyId" : "2ce1e8abbce36cce40a75293b85bc1cf",
+  "time" : {
+    "start" : 1761788902225,
+    "stop" : 1761788908475,
+    "duration" : 6250
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "_Class__pytest_setup_class",
+    "time" : {
+      "start" : 1761788769082,
+      "stop" : 1761788769082,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "afterStages" : [ {
+    "name" : "_Class__pytest_setup_class::0",
+    "time" : {
+      "start" : 1761788932273,
+      "stop" : 1761788932273,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test01"
+  }, {
+    "name" : "host",
+    "value" : "WIN-VFH4K2S5P24"
+  }, {
+    "name" : "thread",
+    "value" : "10024-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "d",
+    "value" : "{'key': 'K008', 'zanhao': 'nswe', 'pwd': '1111', 'suomin': '密码长度低于业务要求'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b4190b4f82c491df.json",
+  "parameterValues" : [ "{'key': 'K008', 'zanhao': 'nswe', 'pwd': '1111', 'suomin': '密码长度低于业务要求'}" ]
+}

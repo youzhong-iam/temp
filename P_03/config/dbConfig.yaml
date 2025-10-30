@@ -1,0 +1,10 @@
+testEnv:
+  IP: "192.168.3.45"
+  username: "root"
+  pwd: "123456"
+
+devEnv:
+  IP: "192.168.3.56"
+  username: "root"
+  pwd: "123456"
+

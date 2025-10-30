@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/config/dbConfig.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/config/webConfig.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/login.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/dbConfig.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/pytest.ini" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/webConfig.yaml" charset="GBK" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>

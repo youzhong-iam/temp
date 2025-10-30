@@ -1,0 +1,91 @@
+[ {
+  "uid" : "d6673b93a1ca048e",
+  "name" : "test_login_002[d1]",
+  "time" : {
+    "start" : 1761788826510,
+    "stop" : 1761788836495,
+    "duration" : 9985
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b2eadd9080d9c1a8",
+  "name" : "test_login_003[d0]",
+  "time" : {
+    "start" : 1761788846360,
+    "stop" : 1761788858785,
+    "duration" : 12425
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4e035b4d4278d559",
+  "name" : "test_login_004[d3]",
+  "time" : {
+    "start" : 1761788918458,
+    "stop" : 1761788924671,
+    "duration" : 6213
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "69af7c1723f1b47",
+  "name" : "test_login_001[d0]",
+  "time" : {
+    "start" : 1761788772880,
+    "stop" : 1761788780677,
+    "duration" : 7797
+  },
+  "status" : "passed",
+  "severity" : "minor"
+}, {
+  "uid" : "5e2d9498ffc70680",
+  "name" : "test_login_001[d1]",
+  "time" : {
+    "start" : 1761788792420,
+    "stop" : 1761788799457,
+    "duration" : 7037
+  },
+  "status" : "passed",
+  "severity" : "minor"
+}, {
+  "uid" : "b4190b4f82c491df",
+  "name" : "test_login_004[d2]",
+  "time" : {
+    "start" : 1761788902225,
+    "stop" : 1761788908475,
+    "duration" : 6250
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ebdeaa228b28e0b2",
+  "name" : "test_login_004[d1]",
+  "time" : {
+    "start" : 1761788885864,
+    "stop" : 1761788892202,
+    "duration" : 6338
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "685a794ef8d2068c",
+  "name" : "test_login_002[d0]",
+  "time" : {
+    "start" : 1761788809343,
+    "stop" : 1761788816533,
+    "duration" : 7190
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f8e5db8de80f235a",
+  "name" : "test_login_004[d0]",
+  "time" : {
+    "start" : 1761788868770,
+    "stop" : 1761788875123,
+    "duration" : 6353
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

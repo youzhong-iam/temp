@@ -1,0 +1,113 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "test_login_001[d0]",
+    "uid" : "69af7c1723f1b47",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788772880,
+      "stop" : 1761788780677,
+      "duration" : 7797
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K001', 'zanhao': 'nswe', 'pwd': '111111', 'yuqi': 'nswe，欢迎光临', 'suomin': '正确账号正确密码'}" ]
+  }, {
+    "name" : "test_login_001[d1]",
+    "uid" : "5e2d9498ffc70680",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788792420,
+      "stop" : 1761788799457,
+      "duration" : 7037
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K003', 'zanhao': ' nswe ', 'pwd': '111111', 'yuqi': 'nswe，欢迎光临', 'suomin': '账号首尾带空格'}" ]
+  }, {
+    "name" : "test_login_002[d0]",
+    "uid" : "685a794ef8d2068c",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788809343,
+      "stop" : 1761788816533,
+      "duration" : 7190
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K002', 'zanhao': 'nswe', 'pwd': '123456', 'suomin': '正确账号错误密码'}" ]
+  }, {
+    "name" : "test_login_002[d1]",
+    "uid" : "d6673b93a1ca048e",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788826510,
+      "stop" : 1761788836495,
+      "duration" : 9985
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K010', 'zanhao': 'nswes', 'pwd': '111111', 'suomin': '错误账号正确密码'}" ]
+  }, {
+    "name" : "test_login_003[d0]",
+    "uid" : "b2eadd9080d9c1a8",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788846360,
+      "stop" : 1761788858785,
+      "duration" : 12425
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K005', 'zanhao': '', 'pwd': '111111', 'suomin': '账号为空'}" ]
+  }, {
+    "name" : "test_login_004[d0]",
+    "uid" : "f8e5db8de80f235a",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788868770,
+      "stop" : 1761788875123,
+      "duration" : 6353
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K004', 'zanhao': 'nswe', 'pwd': ' 111111 ', 'suomin': '密码首尾带空格'}" ]
+  }, {
+    "name" : "test_login_004[d1]",
+    "uid" : "ebdeaa228b28e0b2",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788885864,
+      "stop" : 1761788892202,
+      "duration" : 6338
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K006', 'zanhao': 'nswe', 'pwd': '', 'suomin': '密码为空'}" ]
+  }, {
+    "name" : "test_login_004[d2]",
+    "uid" : "b4190b4f82c491df",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788902225,
+      "stop" : 1761788908475,
+      "duration" : 6250
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K008', 'zanhao': 'nswe', 'pwd': '1111', 'suomin': '密码长度低于业务要求'}" ]
+  }, {
+    "name" : "test_login_004[d3]",
+    "uid" : "4e035b4d4278d559",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761788918458,
+      "stop" : 1761788924671,
+      "duration" : 6213
+    },
+    "flaky" : false,
+    "parameters" : [ "{'key': 'K009', 'zanhao': 'nswe', 'pwd': '1111111111111111111111111111111111111111111111111111111111111111111111111', 'suomin': '密码长度大于业务要求'}" ]
+  } ]
+}
